@@ -114,25 +114,3 @@ If you find this code to be useful for your research, please consider citing.
 
 ### Acknowledgement
 The implementation of BLIP relies on resources from <a href="https://github.com/salesforce/ALBEF">ALBEF</a>, <a href="https://github.com/huggingface/transformers">Huggingface Transformers</a>, and <a href="https://github.com/rwightman/pytorch-image-models/tree/master/timm">timm</a>. We thank the original authors for their open-sourcing.
-
-## Citing this fork
-
-For the original work, please cite [salesforce/BLIP](https://github.com/salesforce/BLIP) and follow its citation instructions. This copy was forked from [pharmapsychotic/BLIP](https://github.com/pharmapsychotic/BLIP). Use the entry below to identify this fork.
-
-Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
-
-<details>
-<summary>📚 <i>BibTeX</i></summary>
-
-```bibtex
-@misc{aydogan2024blip,
-  author       = {{salesforce/BLIP contributors} and Gökay Aydoğan},
-  title        = {{BLIP (gokayfem fork of salesforce/BLIP)}},
-  year         = {2024},
-  howpublished = {\url{https://github.com/gokayfem/BLIP}},
-  note         = {GitHub fork of salesforce/BLIP, maintained by gokayfem},
-  url          = {https://github.com/gokayfem/BLIP}
-}
-```
-
-</details>
